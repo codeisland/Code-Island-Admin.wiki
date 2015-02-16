@@ -1,19 +1,22 @@
 
-printouts of specific issues for work groups
-outreach to include specific projects/issues
-Presentation Portion
-Work Portion
+## Feb 16th  Meetup
+- Serve RI snow removal matching
+- printouts of specific issues for work groups
 
-Data Visualization
-Sankey: Walk thru diagram/plan
-Area: Update & discuss next steps
-Google Trekker
-how to generate list of potential locations to document
-Balance
-Can we stand it up in one night?
-Domain infrastructure
-Emails req'd for chat functions;
-Github issues to project pages
-Map w/parking to website
-Overflow
-survey of city/town open data
+## Work Portion
+1. Data Visualization
+  - Sankey: Walk thru diagram/plan
+  - Area: Update & discuss next steps
+2. Google Trekker
+  - how to generate list of potential locations to document
+3. Balance 
+  - Add PIN and info
+4. Home Page
+  - Pull Request; 
+  - Logo
+  - Map w/parking to website
+5. Healthy Homes
+  - splash Page
+  - account deletion/editing
+5. Overflow 
+  - survey of city/town open data
