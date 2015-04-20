@@ -1,7 +1,7 @@
 ## New For This Meetup
 - Introductions
 - Updates
-- 
+- Speaker Ideas
 
 ## Work Portion
 1. Get Signed up on ([Google Group](https://groups.google.com/a/codeforamerica.org/forum/?utm_medium=email&utm_source=footer#!forum/brigade))
@@ -14,19 +14,18 @@
 4. RIAHH Webpage
   - Tumblr v Wordpress
   - Spin up first draft
-
-Host Open Portal
-Neighborhood Map
-Data Visualization
+5. Host Open Portal
+6. Neighborhood Map
+7. Data Visualization
   - New Budget Update & discuss next steps
-Domain infrastructure 
-  - Emails sign up for Slack like Vermont 
+8. Admin Needs
+  - NDoCH event planning
   - Map w/parking to website Update Meetups
 Municipality needs
     - Pawtucket
-5. Census 
+9. Census 
   - Try emails to accept changes
-6.  Balance 
+10. Balance 
   - Need sample ID 
-7. Google Trekker 
+11. Google Trekker 
   - Need Next Steps
